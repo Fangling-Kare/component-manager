@@ -1,0 +1,23 @@
+# Python 字节码
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller 打包产物
+build/
+dist/
+
+# 数据库文件（含用户数据，不应提交）
+*.db
+*.db.backup
+
+# 用户本地配置
+config.json
+
+# IDE / 编辑器
+.vscode/
+.idea/
+
+# 系统文件
+Thumbs.db
+Desktop.ini
