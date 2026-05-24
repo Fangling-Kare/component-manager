@@ -18,6 +18,9 @@ config.json
 .vscode/
 .idea/
 
+# IDE 计划文档
+.trae/
+
 # 系统文件
 Thumbs.db
 Desktop.ini
